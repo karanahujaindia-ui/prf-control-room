@@ -1,0 +1,4 @@
+name,email,password,role,department
+Test Supervisor,test.supervisor@punchratna.com,TestPass123!,supervisor,rm_processing
+Test Control Room,test.controlroom@punchratna.com,TestPass123!,control_room,
+Test Technician,test.tech@punchratna.com,TestPass123!,technician,

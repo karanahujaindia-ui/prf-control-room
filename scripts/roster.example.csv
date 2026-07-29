@@ -1,0 +1,5 @@
+name,email,password,role,department
+Ramesh Kumar,ramesh.kumar@punchratna.com,ChangeMe123!,supervisor,rm_processing
+Suresh Patel,suresh.patel@punchratna.com,ChangeMe123!,supervisor,forging
+Anita Sharma,anita.sharma@punchratna.com,ChangeMe123!,control_room,
+Vikram Singh,vikram.singh@punchratna.com,ChangeMe123!,technician,
